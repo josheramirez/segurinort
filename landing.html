@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Segurinort seguridad privada</title>
+<meta name="claude:search" content="Página de inicio de una empresa de seguridad privada del norte de Chile. Presenta servicios de guardias, patrullaje, drones, monitoreo 24/7 y cámaras, los sectores que atiende, preguntas frecuentes y contacto, con un botón para ingresar al sistema de gestión. Diseño en verde, arena y terracota con un carrusel de fotos de guardias en faena minera, central de monitoreo y campo agrícola.">
+<meta name="description" content="Segurinort: seguridad privada para minería, agricultura y energía solar en el norte de Chile. Guardias OS-10, patrullaje móvil, drones y monitoreo 24/7 desde Copiapó.">
+<meta name="theme-color" content="#0f3d24">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c1811);--ink:light-dark(#10241a,#eef3ef);--mut:light-dark(#4d6157,#a9bcb1);
+  --line:light-dark(#e3e9e5,#22362b);--card:light-dark(#f5f8f6,#13241a);
+  --g:#1f8a49;--gd:#0f3d24;--gx:#0a2a19;--sand:#e4a83b;--terra:#b3602f;--sandsoft:light-dark(#fbf1dc,#2a2214)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,"Arial Black",Arial,sans-serif;font-stretch:110%;line-height:1.05;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(32px,3.4vw,52px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700;line-height:1.2}
+p{margin:0}
+/* Un solo margen lateral para cabecera, secciones y pie: así sus bordes siempre coinciden.
+   Llega a 10% por lado en pantallas anchas y baja de forma gradual en tablet y celular. */
+:root{--gut:clamp(max(16px,5vw),calc(20vw - 100px),10vw)}
+.band{padding-block:clamp(44px,6vw,92px);padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--mut);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px Inter,Arial,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.btn svg{width:20px;height:20px}
+.b-sand{background:var(--sand);color:#2b1a05}
+.b-sand:hover{background:#efb54a}
+.b-line{border-color:rgba(255,255,255,.45);color:#fff}
+.b-line:hover{background:rgba(255,255,255,.08)}
+.b-green{background:var(--g);color:#fff}
+.b-green:hover{background:#1a7a40}
+.i{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* Cabecera */
+header{position:sticky;top:0;z-index:20;background:var(--gx);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;gap:22px;min-height:70px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.brand img{display:block;height:auto}
+.brand b{font:800 21px/1 Archivo,"Arial Black",sans-serif;font-stretch:112%;letter-spacing:.01em}
+.brand b span{color:#5fd08d}
+.links{display:flex;gap:22px;margin-left:auto}
+.links a{text-decoration:none;color:#cfe0d6;font-weight:500;font-size:15px}
+.links a:hover{color:#fff}
+.nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:1180px){.links{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:420px){.brand b{font-size:18px}.nav .btn span{display:none}}
+
+/* Portada */
+.hero{background:linear-gradient(180deg,var(--gx),var(--gd));color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .txt{align-self:center}
+.hero .lead{color:#c5d8cc}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .ok{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;color:#c5d8cc;font-size:14.5px}
+.hero .ok span{display:flex;align-items:center;gap:7px}
+.hero .ok svg{width:18px;height:18px;color:var(--sand)}
+/* Carrusel */
+.car{position:relative;border-radius:0 24px 24px 0;overflow:hidden;aspect-ratio:4/5;max-height:min(78vh,720px);width:112%;justify-self:end}
+.slides figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease}
+.slides figure.on{opacity:1}
+.slides img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 19%,#000 55%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 19%,#000 55%)}
+.slides figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 24px 58px;text-align:center;color:#fff}
+/* La banda oscura del título lleva el mismo fundido que la foto, para que el borde izquierdo no se corte */
+.slides figcaption::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,29,17,0),rgba(7,29,17,.8));-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 19%,#000 55%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 19%,#000 55%)}
+.slides figcaption{z-index:0;isolation:isolate}
+.slides figcaption b{display:block;font:700 20px/1.2 Archivo,"Arial Black",sans-serif;font-stretch:108%}
+.slides figcaption span{font-size:15px;color:#d5e5db}
+.nav-b{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(7,29,17,.55);color:#fff;display:grid;place-items:center;cursor:pointer}
+.nav-b:hover{background:rgba(7,29,17,.8)}
+.nav-b:focus-visible,.dots button:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.nav-b svg{width:22px;height:22px}
+.prev{left:12px}.next{right:12px}
+.dots{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;gap:4px}
+.dots button{width:30px;height:30px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:22px;height:5px;border-radius:9px;background:rgba(255,255,255,.4)}
+.dots button[aria-selected=true]::before{background:var(--sand)}
+.prog{position:absolute;left:30%;right:30%;bottom:14px;height:3px;border-radius:9px;overflow:hidden;background:rgba(255,255,255,.18)}
+.prog i{display:block;height:100%;width:0;background:var(--sand)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.car{aspect-ratio:4/4.6;justify-self:stretch;width:100%;border-radius:0 0 24px 24px}.slides img{-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) 12%,#000 34%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) 12%,#000 34%)}.slides figcaption::before{-webkit-mask-image:none;mask-image:none}.prev{left:12px}}
+
+/* Cifras */
+.figs{background:var(--sand);color:#2b1a05;padding-block:30px}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.figs b{display:block;font:800 clamp(34px,4vw,48px)/1 Archivo,"Arial Black",sans-serif;font-stretch:110%}
+.figs span{font-size:15px;font-weight:500}
+@media(max-width:700px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Servicios */
+.grid{display:grid;gap:18px;margin-top:38px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:960px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.g3{grid-template-columns:minmax(0,1fr)}}
+.svc{background:var(--card);border-radius:18px;padding:26px}
+.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--gd);color:#7fe0a6;display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:27px;height:27px}
+.svc p{color:var(--mut);margin-top:8px;font-size:15.5px}
+
+/* Sectores */
+.sect{background:var(--gd);color:#fff}
+.sect .lead{color:#c5d8cc}
+.sec{border-radius:18px;overflow:hidden;background:#0b2f1c}
+.sec img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.sec div{padding:20px 22px 24px}
+.sec p{color:#bcd2c4;margin-top:8px;font-size:15.5px}
+
+/* Plataforma */
+.plat .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.plat .wrap{grid-template-columns:minmax(0,1fr)}}
+.feat{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:14px}
+.feat li{display:flex;gap:14px;align-items:flex-start}
+.feat li svg{width:24px;height:24px;flex:none;color:var(--g);margin-top:2px}
+.feat b{display:block}
+.feat span{color:var(--mut);font-size:15.5px}
+.phone{justify-self:center;width:min(310px,100%);background:#0d1712;border-radius:38px;padding:12px;box-shadow:0 30px 60px -20px rgba(10,42,25,.55)}
+.scr{background:#f3f6f4;border-radius:28px;overflow:hidden;color:#10241a;font-size:13px}
+.scr .top{background:var(--gd);color:#fff;padding:22px 18px 40px}
+.scr .top small{opacity:.75;font-size:11px}
+.scr .top b{display:block;font-size:17px;margin-top:2px}
+.scr .body{padding:0 14px 18px;margin-top:-26px;display:grid;gap:10px}
+.scr .card{background:#fff;border-radius:14px;padding:13px 14px;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.scr .bar{height:7px;border-radius:9px;background:#e3e9e5;margin:8px 0 4px}
+.scr .bar i{display:block;height:100%;width:75%;border-radius:9px;background:var(--g)}
+.scr .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.scr .two div{background:#fff;border-radius:14px;padding:13px;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.scr .two svg{width:22px;height:22px;color:var(--g);display:block;margin-bottom:8px}
+.scr .pan{background:#e5383b;color:#fff;border-radius:14px;padding:14px;text-align:center;font-weight:700}
+
+/* Valores */
+.vals{background:var(--sandsoft)}
+.val{border-top:3px solid var(--terra);padding-top:18px}
+.val p{color:var(--mut);margin-top:8px}
+
+/* Preguntas */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 24px Archivo,sans-serif;color:var(--g);flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding:0 0 18px}
+
+/* Contacto */
+.contact{background:var(--gx);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact .lead{color:#c5d8cc}
+.data{display:grid;gap:14px;background:#0f3d24;border-radius:20px;padding:26px}
+.data a,.data div{display:flex;gap:14px;align-items:center;text-decoration:none;font-size:16px}
+.data svg{width:22px;height:22px;color:var(--sand);flex:none}
+.data small{display:block;color:#a9c4b3;font-size:13px}
+footer{background:#071d11;color:#9db6a7;font-size:14px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding-block:22px}
+footer a{text-decoration:none;color:#cfe0d6}
+/* Ventana de ingreso */
+.acc{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:20px;background:rgba(6,20,12,.62);backdrop-filter:blur(4px)}
+.acc.on{display:grid}
+.acc form{width:min(400px,100%);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.acc h3{font-size:24px;margin-bottom:4px}
+.acc .sub{color:var(--mut);font-size:14px;margin-bottom:18px}
+.acc label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+.acc input{width:100%;min-height:46px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Inter,Arial,sans-serif}
+.acc input:focus{outline:3px solid var(--sand);outline-offset:1px}
+.acc .err{color:#d64545;font-size:14px;min-height:20px;margin-top:10px}
+.acc .row{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+.acc .row .btn{min-height:44px}
+.acc .x{background:transparent;border:2px solid var(--line);color:var(--ink);cursor:pointer}
+.acc .row .b-green{border:0;cursor:pointer}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f4"/><stop offset="1" stop-color="#97a1ab"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25904f"/><stop offset="1" stop-color="#11532c"/></linearGradient>
+    <linearGradient id="sy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeed3"/><stop offset="1" stop-color="#f1d49b"/></linearGradient>
+    <clipPath id="win"><path d="M24.5 46V30a15.5 15.5 0 0 1 31 0v16z"/></clipPath>
+  </defs>
+  <symbol id="mark" viewBox="0 0 80 88">
+    <path d="M20 46V30a20 20 0 0 1 40 0v16" fill="none" stroke="url(#sk)" stroke-width="9"/>
+    <g clip-path="url(#win)">
+      <rect x="20" y="10" width="40" height="40" fill="url(#sy)"/>
+      <path d="M20 46 43 16.5 47.5 30 38 46z" fill="#cf7f47"/>
+      <path d="M43 16.5 60 40v6H38l9.5-16z" fill="#8e4723"/>
+      <path d="M20 41.5q12-6.5 24-1.5t16-2V46H20z" fill="#e4a83b"/>
+    </g>
+    <rect x="10" y="42" width="60" height="40" rx="11" fill="url(#bd)"/>
+    <rect x="12.5" y="44.5" width="55" height="35" rx="9" fill="none" stroke="#fff" stroke-opacity=".16"/>
+    <circle cx="40" cy="58.5" r="5.2" fill="#0b3d20"/>
+    <path d="M37.2 61h5.6l1.4 9.5h-8.4z" fill="#0b3d20"/>
+  </symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path class="i" d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H3"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path class="i" d="M12 2.5 4 5.5v6c0 5 3.4 8.9 8 10 4.6-1.1 8-5 8-10v-6z"/><path class="i" d="m9 12 2 2 4-4"/></symbol>
+</svg>
+
+<header class="band" style="padding-block:0">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Segurinort, inicio"><img src="assets/logo-segurinort-sm.webp" alt="Logo Segurinort" width="46" height="54"><b>SEGURI<span>NORT</span></b></a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#servicios">Servicios</a><a href="#sectores">Sectores</a><a href="#plataforma">Plataforma</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn b-sand" href="index.html" id="btn-ingresar-top"><svg><use href="#i-in"/></svg><span>Ingresar al sistema</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Seguridad privada para la minería, el agro y la energía del norte de Chile</h1>
+      <p class="lead">Desde Copiapó combinamos vigilancia presencial con tecnología: guardias acreditados, patrullaje móvil, drones y una central de monitoreo que no se detiene.</p>
+      <div class="cta">
+        <a class="btn b-sand" href="#contacto" id="btn-cotizar">Solicitar cotización</a>
+        <a class="btn b-line" href="index.html" id="btn-ingresar-hero"><svg><use href="#i-in"/></svg>Ingresar al sistema</a>
+      </div>
+      <div class="ok"><span><svg><use href="#i-ok"/></svg>Personal con credencial OS-10</span><span><svg><use href="#i-ok"/></svg>Monitoreo 24/7</span><span><svg><use href="#i-ok"/></svg>Vigilancia aérea con drones</span></div>
+    </div>
+
+    <!-- Carrusel de fotos -->
+    <div class="car" id="carrusel" role="region" aria-roledescription="carrusel" aria-label="Segurinort en terreno">
+      <div class="slides" id="slides"></div>
+      <button class="nav-b prev" id="car-prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path class="i" d="m15 18-6-6 6-6"/></svg></button>
+      <button class="nav-b next" id="car-next" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path class="i" d="m9 18 6-6-6-6"/></svg></button>
+      <div class="dots" id="car-dots" role="tablist" aria-label="Elegir foto"></div>
+      <div class="prog"><i id="car-prog"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="figs band" aria-label="Segurinort en cifras">
+  <div class="wrap" id="figs"></div>
+</section>
+
+<section class="band" id="servicios">
+  <div class="wrap">
+    <h2>Servicios especializados</h2>
+    <p class="lead">Soluciones integrales que se adaptan a cada faena, predio o instalación.</p>
+    <div class="grid g3" id="svc"></div>
+  </div>
+</section>
+
+<section class="band sect" id="sectores">
+  <div class="wrap">
+    <h2>Protegemos las industrias que mueven el norte</h2>
+    <p class="lead">Más de 15 años trabajando en terreno, con grandes distancias, turnos extensos y condiciones extremas.</p>
+    <div class="grid g3" id="sec"></div>
+  </div>
+</section>
+
+<section class="band plat" id="plataforma">
+  <div class="wrap">
+    <div>
+      <h2>Tu servicio de seguridad, en tiempo real</h2>
+      <p class="lead">Nuestra plataforma de gestión registra cada ronda, novedad y vuelo de dron. Tú ves en línea lo que pasa en tu instalación.</p>
+      <ul class="feat" id="feat"></ul>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn b-green" href="index.html" id="btn-ingresar-plat"><svg><use href="#i-in"/></svg>Ingresar al sistema</a>
+        <a class="btn" style="border-color:var(--line)" href="#contacto">Quiero una demostración</a>
+      </div>
+    </div>
+    <div class="phone" aria-label="Vista de la app del guardia">
+      <div class="scr">
+        <div class="top"><small>EN TURNO AHORA</small><b>Faena · Portería norte</b><small>08:00 – 20:00</small></div>
+        <div class="body">
+          <div class="card"><b>Rondas del turno</b><div class="bar"><i></i></div><span style="color:#4d6157">9 de 12 puntos marcados</span></div>
+          <div class="two">
+            <div><svg viewBox="0 0 24 24"><rect class="i" x="3" y="3" width="7" height="7" rx="1"/><rect class="i" x="14" y="3" width="7" height="7" rx="1"/><rect class="i" x="3" y="14" width="7" height="7" rx="1"/><path class="i" d="M14 14h3v3h-3zM20 14v.01M17 20h4v-3"/></svg>Marcar ronda</div>
+            <div><svg viewBox="0 0 24 24"><path class="i" d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/><circle class="i" cx="12" cy="13" r="4"/></svg>Novedad</div>
+          </div>
+          <div class="pan">Botón de pánico</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band vals">
+  <div class="wrap">
+    <h2>Lo que nos define</h2>
+    <div class="grid g3" id="vals"></div>
+  </div>
+</section>
+
+<section class="band faq" id="preguntas">
+  <div class="wrap">
+    <div><h2>Preguntas frecuentes</h2><p class="lead">¿Tienes otra duda? Escríbenos y te respondemos el mismo día hábil.</p></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Protegiendo lo que más valoras</h2>
+      <p class="lead">Cuéntanos qué necesitas proteger y diseñamos una solución a la medida de tu operación.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+        <a class="btn b-sand" id="btn-whatsapp" href="https://wa.me/56972266421?text=Hola%20Segurinort%2C%20quiero%20solicitar%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn b-line" id="btn-mail" href="mailto:contacto@segurinort.cl?subject=Solicitud%20de%20cotizaci%C3%B3n">contacto@segurinort.cl</a>
+      </div>
+    </div>
+    <div class="data">
+      <a href="https://www.google.com/maps/search/?api=1&query=Rafael+Torreblanca+342+Copiap%C3%B3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path class="i" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle class="i" cx="12" cy="9.5" r="2.5"/></svg><span>Rafael Torreblanca 342, Copiapó<small>Región de Atacama</small></span></a>
+      <a href="tel:+56972266421"><svg viewBox="0 0 24 24"><path class="i" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+56 9 7226 6421<small>Celular y WhatsApp</small></span></a>
+      <a href="tel:+56522581619"><svg viewBox="0 0 24 24"><rect class="i" x="6" y="2.5" width="12" height="19" rx="2.5"/><path class="i" d="M11 18h2"/></svg><span>+56 52 258 1619<small>Teléfono fijo</small></span></a>
+      <div><svg viewBox="0 0 24 24"><circle class="i" cx="12" cy="12" r="9"/><path class="i" d="M12 7v5l3 2"/></svg><span>Central operativa 24/7<small>Todos los días del año</small></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:0">
+  <div class="wrap">
+    <a class="brand" href="#inicio" style="color:#fff"><img src="assets/logo-segurinort-sm.webp" alt="Logo Segurinort" width="38" height="45"><b style="font-size:17px">SEGURI<span>NORT</span></b></a>
+    <span>© <span id="yr"></span> Segurinort SpA · Copiapó, Chile</span>
+    <a href="index.html" id="btn-ingresar-foot">Ingresar al sistema →</a>
+    <small style="flex-basis:100%">Por seguridad, este sitio registra la dirección IP, el país, la fecha, la página visitada y el navegador. Estos datos se conservan por un máximo aproximado de 30 días.</small>
+  </div>
+</footer>
+
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const ic = {
+    garita: '<path class="i" d="M3 10 12 4l9 6"/><path class="i" d="M5 9v11h14V9"/><rect class="i" x="8" y="12" width="5" height="4" rx=".5"/><path class="i" d="M15 20v-6h2v6"/>',
+    auto: '<path class="i" d="M3 16V12l2-5h10l3 5h2a1 1 0 0 1 1 1v3"/><circle class="i" cx="7" cy="17" r="2"/><circle class="i" cx="17" cy="17" r="2"/><path class="i" d="M9 17h6M8 4h4"/>',
+    dron: '<circle class="i" cx="5" cy="5" r="2.5"/><circle class="i" cx="19" cy="5" r="2.5"/><circle class="i" cx="5" cy="19" r="2.5"/><circle class="i" cx="19" cy="19" r="2.5"/><rect class="i" x="9" y="9" width="6" height="6" rx="1.5"/><path class="i" d="m7 7 2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/>',
+    radio: '<path class="i" d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-1v-7h3M4 13v5a2 2 0 0 0 2 2h1v-7H4"/>',
+    cam: '<path class="i" d="M3 7h12l4 3v3l-4 3H3z"/><path class="i" d="M8 16v4M5 20h6M19 10l2-1v5l-2-1"/>',
+    aseo: '<path class="i" d="M14 3l-3 9M7 12h10l2 9H5z"/><path class="i" d="M9 16v5M13 16v5"/>',
+    check: '<path class="i" d="M12 2.5 4 5.5v6c0 5 3.4 8.9 8 10 4.6-1.1 8-5 8-10v-6z"/><path class="i" d="m9 12 2 2 4-4"/>'
+  };
+  const svg = (k, s = 24) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>`;
+
+  // Datos tomados del sitio actual de Segurinort
+  $('#figs').innerHTML = [['15', 'años de experiencia'], ['50', 'profesionales'], ['24/7', 'monitoreo continuo'], ['+500', 'empresas confían en nosotros']]
+    .map(([n, t]) => `<div><b>${n}</b><span>${t}</span></div>`).join('');
+
+  $('#svc').innerHTML = [
+    ['garita', 'Seguridad y vigilancia fija', 'Guardias en garita, romaneros para control de carga y personal en accesos, con presencia continua en tu instalación.'],
+    ['auto', 'Patrullaje móvil', 'Móviles equipados para rondas periódicas y respuesta inmediata en terreno ante cualquier emergencia.'],
+    ['dron', 'Vigilancia aérea con drones', 'Supervisión de grandes superficies y zonas de difícil acceso con imágenes de alta resolución, incluso de noche.'],
+    ['radio', 'Monitoreo y comunicaciones 24/7', 'Nuestra central opera sin interrupciones para coordinar alertas, registros y acciones inmediatas.'],
+    ['cam', 'Instalación de cámaras', 'Diseño e instalación de sistemas CCTV adaptados a tu infraestructura, con monitoreo remoto.'],
+    ['aseo', 'Aseo industrial especializado', 'Equipos de limpieza industrial que cumplen normas de seguridad y eficiencia.']
+  ].map(([k, t, p]) => `<article class="svc"><div class="ic">${svg(k)}</div><h3>${t}</h3><p>${p}</p></article>`).join('');
+
+  $('#sec').innerHTML = [
+    ['sector-mineria', 'Acceso principal a una faena minera con garita, barreras, guardias y un camión minero', 'Minería', 'Control de accesos a faenas, romaneo de carga, campamentos y patrullaje de grandes perímetros.'],
+    ['sector-agricola', 'Dron de vigilancia sobre campos de cultivo cercados en el desierto, con garita y camioneta', 'Agrícola', 'Resguardo de predios, bodegas de insumos y maquinaria, con rondas nocturnas y apoyo de drones.'],
+    ['sector-fotovoltaica', 'Parque solar en el desierto rodeado por un cerco perimetral, con camionetas de patrullaje', 'Fotovoltaica', 'Vigilancia de parques solares extensos y aislados, donde el patrullaje aéreo marca la diferencia.']
+  ].map(([img, alt, t, p]) => `<article class="sec"><img src="assets/img/${img}.webp" alt="${alt}" width="800" height="450" loading="lazy"><div><h3>${t}</h3><p>${p}</p></div></article>`).join('');
+
+  $('#feat').innerHTML = [
+    ['Rondas verificadas con QR y GPS', 'Cada punto de control queda registrado con hora y guardia.'],
+    ['Libro de novedades digital', 'Incidentes con fotos, gravedad y seguimiento hasta su cierre.'],
+    ['Botón de pánico', 'Alerta inmediata a la central y al supervisor con la ubicación.'],
+    ['Portal e informe mensual', 'Tus rondas, novedades y vuelos de dron, listos en PDF.']
+  ].map(([b, s]) => `<li>${svg('check')}<div><b>${b}</b><span>${s}</span></div></li>`).join('');
+
+  $('#vals').innerHTML = [
+    ['Compromiso', 'Adaptamos cada solución a las necesidades específicas de tu operación.'],
+    ['Innovación', 'Incorporamos tecnología avanzada para que la vigilancia sea más efectiva.'],
+    ['Confianza', 'Más de 500 empresas nos confían la protección de sus activos y operaciones.']
+  ].map(([t, p]) => `<div class="val"><h3>${t}</h3><p>${p}</p></div>`).join('');
+
+  $('#faq').innerHTML = [
+    ['¿Qué sectores cubren sus servicios?', 'Trabajamos principalmente con los sectores minero, agrícola y fotovoltaico del norte de Chile.'],
+    ['¿Cómo funcionan los servicios de vigilancia?', 'Combinamos vigilancia presencial con tecnología: guardias, patrullaje móvil, drones y cámaras.'],
+    ['¿Tienen monitoreo 24/7?', 'Sí. Nuestra central de monitoreo opera todos los días del año.'],
+    ['¿Cómo aseguran la calidad del personal?', 'Nuestro personal está capacitado y cuenta con credencial OS-10 vigente.'],
+    ['¿Ofrecen soluciones a medida?', 'Sí. Diseñamos cada servicio según las necesidades de tu industria e instalación.'],
+    ['¿Cuál es el tiempo de respuesta ante emergencias?', 'Respondemos de inmediato gracias a nuestro equipo en terreno y la central 24/7.']
+  ].map(([q, a], i) => `<details ${i ? '' : 'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+  // Carrusel automático: cambia cada 6 s, se pausa al pasar el mouse o al enfocar, y no avanza solo con movimiento reducido
+  const fotos = [
+    ['assets/img/mineria', 'Control de acceso en faena minera', 'Guardias acreditados y comunicación permanente en terreno.', 'Dos guardias de seguridad con casco, chaleco reflectante y radio en el acceso a una mina a rajo abierto'],
+    ['assets/img/central-monitoreo', 'Central de monitoreo 24/7', 'Cámaras, alertas y coordinación inmediata, todos los días del año.', 'Operadora con audífonos frente a una pared de monitores de cámaras de seguridad'],
+    ['assets/img/agricola', 'Resguardo de predios agrícolas', 'Rondas y control de accesos en campos, bodegas y maquinaria.', 'Guardia de seguridad con radio en un camino entre viñedos, con cerros al fondo']
+  ];
+  $('#slides').innerHTML = fotos.map(([src, t, p, alt], i) => `<figure class="${i ? '' : 'on'}" aria-hidden="${i ? 'true' : 'false'}"><img src="${src}.webp" srcset="${src}-sm.webp 648w, ${src}.webp 864w" sizes="(max-width: 860px) 92vw, 46vw" alt="${alt}" width="864" height="1152" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}><figcaption><b>${t}</b><span>${p}</span></figcaption></figure>`).join('');
+  $('#car-dots').innerHTML = fotos.map((f, i) => `<button role="tab" id="dot-${i}" aria-label="Foto ${i + 1}: ${f[1]}" aria-selected="${i ? 'false' : 'true'}"></button>`).join('');
+  const slides = [...document.querySelectorAll('#slides figure')], dots = [...document.querySelectorAll('#car-dots button')];
+  const bar = $('#car-prog'), car = $('#carrusel');
+  const MS = 6000, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cur = 0, t0 = performance.now(), paused = false, raf;
+  const show = n => {
+    cur = (n + slides.length) % slides.length;
+    slides.forEach((s, i) => { s.classList.toggle('on', i === cur); s.setAttribute('aria-hidden', i === cur ? 'false' : 'true'); });
+    dots.forEach((d, i) => d.setAttribute('aria-selected', i === cur ? 'true' : 'false'));
+    t0 = performance.now();
+  };
+  const tick = now => {
+    if (paused || reduce) t0 = now - (parseFloat(bar.style.width) || 0) / 100 * MS;
+    const k = Math.min(1, (now - t0) / MS);
+    bar.style.width = (reduce ? 0 : k * 100) + '%';
+    if (k >= 1 && !paused && !reduce) show(cur + 1);
+    raf = requestAnimationFrame(tick);
+  };
+  raf = requestAnimationFrame(tick);
+  $('#car-prev').onclick = () => show(cur - 1);
+  $('#car-next').onclick = () => show(cur + 1);
+  dots.forEach((d, i) => d.onclick = () => show(i));
+  car.addEventListener('mouseenter', () => paused = true);
+  car.addEventListener('mouseleave', () => paused = false);
+  car.addEventListener('focusin', () => paused = true);
+  car.addEventListener('focusout', () => paused = false);
+  document.addEventListener('visibilitychange', () => { paused = document.hidden; });
+  // Deslizar con el dedo en el celular
+  let x0 = null;
+  car.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  car.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+  $('#yr').textContent = new Date().getFullYear();
+}
+</script>
+<div class="acc" id="acceso" role="dialog" aria-modal="true" aria-labelledby="acc-t">
+  <form id="acc-form" autocomplete="on">
+    <h3 id="acc-t">Ingresar al sistema</h3>
+    <p class="sub">Acceso para personal y clientes de Segurinort.</p>
+    <label for="acc-u">Usuario</label>
+    <input id="acc-u" name="username" autocomplete="username" required autocapitalize="none" spellcheck="false">
+    <label for="acc-p">Contraseña</label>
+    <input id="acc-p" name="password" type="password" autocomplete="current-password" required>
+    <div class="err" id="acc-e" aria-live="polite"></div>
+    <div class="row"><button type="button" class="btn x" id="acc-c">Cancelar</button><button class="btn b-green" type="submit">Ingresar</button></div>
+  </form>
+</div>
+<script>
+{
+  const KEY = 'segurinort.acceso', HASH = '03e723978ca87e5d6d79531aa15d8a7a8031eafc7db51d3f5c3f19eb70f4f6b8';
+  const box = document.getElementById('acceso'), f = document.getElementById('acc-form'), e = document.getElementById('acc-e');
+  const ok = () => { try { return localStorage.getItem(KEY) === 'ok'; } catch (_) { return false; } };
+  const abrir = () => { e.textContent = ''; box.classList.add('on'); setTimeout(() => document.getElementById('acc-u').focus(), 30); };
+  const cerrar = () => { box.classList.remove('on'); if (location.hash === '#ingresar') history.replaceState(null, '', location.pathname); };
+  const sha = async t => { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); };
+  document.querySelectorAll('a[href="index.html"]').forEach(a => a.addEventListener('click', ev => { if (!ok()) { ev.preventDefault(); abrir(); } }));
+  document.getElementById('acc-c').onclick = cerrar;
+  box.addEventListener('click', ev => { if (ev.target === box) cerrar(); });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && box.classList.contains('on')) cerrar(); });
+  f.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const u = document.getElementById('acc-u').value.trim().toLowerCase(), p = document.getElementById('acc-p').value;
+    let bien = false;
+    try { bien = (await sha(u + ':' + p)) === HASH; } catch (_) { e.textContent = 'Este navegador no permite validar el acceso.'; return; }
+    if (!bien) { e.textContent = 'Usuario o contraseña incorrectos.'; document.getElementById('acc-p').select(); return; }
+    try { localStorage.setItem(KEY, 'ok'); } catch (_) {}
+    location.href = 'index.html';
+  });
+  if (location.hash === '#ingresar' && !ok()) abrir();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+name = "segurinort"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "segurinort-visitas"
+database_id = "b67fc6ea-3f90-430a-9612-8242df2482b2"
