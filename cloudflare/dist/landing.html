@@ -443,9 +443,9 @@ footer a{text-decoration:none;color:#cfe0d6}
 </div>
 <script>
 {
-  const KEY = 'segurinort.acceso', HASH = '03e723978ca87e5d6d79531aa15d8a7a8031eafc7db51d3f5c3f19eb70f4f6b8';
+  const KEY = 'segurinort.acceso', HASH = 'f7a1f1b5cb6a716ad7a98aa87b1c35cd31d654ea3c8084bc09b65431e9ee6c6d';
   const box = document.getElementById('acceso'), f = document.getElementById('acc-form'), e = document.getElementById('acc-e');
-  const ok = () => { try { return localStorage.getItem(KEY) === 'ok'; } catch (_) { return false; } };
+  const ok = () => { try { return localStorage.getItem(KEY) === HASH; } catch (_) { return false; } };
   const abrir = () => { e.textContent = ''; box.classList.add('on'); setTimeout(() => document.getElementById('acc-u').focus(), 30); };
   const cerrar = () => { box.classList.remove('on'); if (location.hash === '#ingresar') history.replaceState(null, '', location.pathname); };
   const sha = async t => { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); };
@@ -459,7 +459,7 @@ footer a{text-decoration:none;color:#cfe0d6}
     let bien = false;
     try { bien = (await sha(u + ':' + p)) === HASH; } catch (_) { e.textContent = 'Este navegador no permite validar el acceso.'; return; }
     if (!bien) { e.textContent = 'Usuario o contraseña incorrectos.'; document.getElementById('acc-p').select(); return; }
-    try { localStorage.setItem(KEY, 'ok'); } catch (_) {}
+    try { localStorage.setItem(KEY, HASH); } catch (_) {}
     location.href = 'index.html';
   });
   if (location.hash === '#ingresar' && !ok()) abrir();
